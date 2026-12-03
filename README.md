@@ -1,10 +1,4 @@
-# Java Spring: миграции и временный ML mock
-
-Главные инструкции: **MIGRATIONS.md** и **MOCK_ML.md**. Для запуска очередей требуется явное PIPELINE_ENABLED=true; по умолчанию они выключены.
-
-
-Java 21, Spring Boot 3.5.16, Maven, Spring MVC/JDBC/AMQP/Security, PostgreSQL, Flyway, HOCON. Это отдельный Java-проект; Kotlin-проект не перезаписывается.
-
+# Главные инструкции: **MIGRATIONS.md** и **MOCK_ML.md**. Для запуска очередей требуется явное PIPELINE_ENABLED=true; по умолчанию они выключены.
 ## Что реализовано
 
 - Загрузка application.conf и необязательного внешнего HOCON.
