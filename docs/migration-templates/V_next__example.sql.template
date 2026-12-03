@@ -1,0 +1,4 @@
+-- Rename to V4__meaningful_description.sql and place in src/main/resources/db/migration.
+-- Describe compatibility, locking and any data backfill before adding executable SQL.
+-- Example only; do not run unchanged:
+-- ALTER TABLE thesis_incidents ADD COLUMN assigned_to TEXT;

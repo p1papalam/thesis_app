@@ -1,0 +1,26 @@
+# Overlay: place project as java-backend/ alongside original compose.yaml.
+services:
+  java-backend:
+    build: ./java-backend
+    restart: unless-stopped
+    environment:
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?required}
+      RABBITMQ_PASSWORD: ${RABBITMQ_PASSWORD:?required}
+      PIPELINE_ENABLED: ${PIPELINE_ENABLED:-false}
+      ANALYSIS_MODE: ${ANALYSIS_MODE:-mock}
+      DEV_API_PASSWORD: ${DEV_API_PASSWORD:?required}
+      COLLECTOR_API_PASSWORD: ${COLLECTOR_API_PASSWORD:?required}
+    ports:
+      - "127.0.0.1:8082:8080"
+    networks: [data]
+    mem_limit: 1g
+    depends_on:
+      postgres:
+        condition: service_healthy
+      rabbitmq:
+        condition: service_healthy
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"

@@ -1,0 +1,1 @@
+{"events":[{"eventId":"ec76b6ac-9597-40aa-baff-7da02fc636a4","occurredAt":"2026-11-19T10:00:00Z","host":"server-01","sourceType":"LINUX","eventType":"login.failure","payload":{"user":"admin","sourceIp":"192.168.1.25"}}]}
